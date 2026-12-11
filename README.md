@@ -28,29 +28,6 @@ NarratoAI 是一款自动化影视解说工具，基于 LLM 实现文案撰写�
 
 </div>
 
-## 重磅福利 🎉
-
-### 火山引擎
-
-感谢字节火山引擎赞助本项目！ 火山方舟 Agent/Coding Plan 国模套餐首购 9.9，支持 GLM‑5.3、Kimi‑K3、DeepSeek、MiniMax、Doubao等，注册免费领2500w Token，统一 API，适配编码与智能体开发。--> [立即前往](https://www.volcengine.com/activity/ai618?utm_source=OWO&utm_medium=devrel-1&utm_campaign=hw&utm_term=NarratoAI&utm_content=hw)
-
-<a href="https://www.volcengine.com/activity/ai618?utm_source=OWO&amp;utm_medium=devrel-1&amp;utm_campaign=hw&amp;utm_term=NarratoAI&amp;utm_content=hw">
-  <img src="docs/volcengine.png" alt="火山引擎 Agent plan & Coding plan" style="width: 100%; max-width: 840px; height: auto;">
-</a>
-
-> 即日起全面支持硅基流动！注册即享2000万免费Token（价值16元平台配额），剪辑10分钟视频仅需0.1元！  
-> 
-> 🔥 快速领福利：  
-> 1️⃣ 点击链接注册：https://cloud.siliconflow.cn/i/MI9PgHwB  
-> 2️⃣ 使用手机号登录，**务必填写邀请码：MI9PgHwB**  
-> 3️⃣ 领取16元配额，极速体验高性价比AI剪辑  
-> 
-> 💡 小成本大创作：  
-> 硅基流动API Key一键接入，智能剪辑效率翻倍！  
-> （注：邀请码为福利领取唯一凭证，注册后自动到账）  
-> 
-> 立即行动，用「MI9PgHwB」解锁你的AI生产力！
-
 ## ⚠️谨防被骗 📢
 
 > 🔎 名称辨析：[**NarratoAI 与 NarratorAI 项目关系、开源范围与使用方式说明**](https://github.com/linyqh/NarratoAI/wiki/NarratoAI-%E4%B8%8E-NarratorAI-%E9%A1%B9%E7%9B%AE%E5%85%B3%E7%B3%BB%E5%92%8C%E5%8C%BA%E5%88%AB)

@@ -32,33 +32,6 @@ NarratoAI is an automated video narration tool that provides an all-in-one solut
 
 </div>
 
-## Major Benefits 🎉
-
-### APIMart
-
-Thanks to APIMart for sponsoring this project! APIMart is a low-cost API platform for AI image & video generation — GPT-Image-2 from $0.006/image, 160+ images per dollar. One async API covers both image and video: submit a task, get an ID, fetch results via polling or callback. Batch tens of thousands of images without timeouts, switch models without changing code. Pay-as-you-go with no monthly fee — [sign up here to get started](https://go.apimart.ai/gh-narratoai).
-
-<a href="https://go.apimart.ai/gh-narratoai">
-  <img src="docs/apimart.png" alt="APIMart" style="width: 100%; max-width: 900px; height: auto;">
-</a>
-
-From now on, fully support DeepSeek model! Register to enjoy 20 million free tokens (worth 14 yuan platform quota), editing a 10-minute video only costs 0.1 yuan!  
-
-🔥 Quick benefits:  
-1️⃣ Click the link to register: https://cloud.siliconflow.cn/i/pyOKqFCV  
-2️⃣ Log in with your phone number, **be sure to fill in the invitation code: pyOKqFCV**  
-3️⃣ Receive a 14 yuan quota, experience high cost-effective AI editing quickly!  
-
-💡 Low cost, high creativity:  
-Silicon Flow API Key can be integrated with one click, doubling intelligent editing efficiency!  
-(Note: The invitation code is the only proof for benefit collection, automatically credited after registration)  
-
-Immediately take action to unlock your AI productivity with "pyOKqFCV"!
-
-😊 Update Steps:
-Integration Package: Click update.bat one-click update script
-Code Build: Use git pull to fetch the latest code
-
 ## Announcement 📢
 _**Note⚠️: Recently, someone has been impersonating the author on x (Twitter) to issue tokens on the pump.fun platform! This is a scam!!! Do not be deceived! Currently, NarratoAI has not made any official promotions on x (Twitter), please be cautious**_
 
